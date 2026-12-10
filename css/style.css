@@ -77,5 +77,35 @@ body {
 .text1{
 
     text-align: justify;
+    padding-bottom: 10px;
+    border-bottom: #16181d 2px solid;
+
+}
+
+.bt1{
+
+    border-radius: 20px ;
+    border: black 2px solid;
+    background-color: #16181d;
+    color: white;
+    padding: 4px;
+    text-decoration: none;
+}
+
+
+.propos{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: #16181d 3px solid;
+
+}
+
+.reser{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
 }
