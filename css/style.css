@@ -14,7 +14,14 @@ body {
     padding: 10px;
     padding-top: 110px;
     font-family: Poppins;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 
+}
+
+main{
+    flex: 1;
 }
 
 .nav1 {
@@ -49,11 +56,11 @@ body {
     align-items: center;
     margin-bottom: 10px;
     padding-bottom: 10px;
-    border-bottom: black 2px solid ;
+    border-bottom: black 2px solid;
 
 }
 
-.but1{
+.but1 {
     margin: 10px;
     padding: 1px;
     display: flex;
@@ -66,15 +73,15 @@ body {
     font-size: 70px;
 }
 
-.main{
+.main {
     border: #16181d 1px solid;
-    border-radius: 25px ;
+    border-radius: 25px;
     padding: 15px;
     margin: 15px;
 
 }
 
-.text1{
+.text1 {
 
     text-align: justify;
     padding-bottom: 10px;
@@ -82,9 +89,9 @@ body {
 
 }
 
-.bt1{
+.bt1 {
 
-    border-radius: 20px ;
+    border-radius: 20px;
     border: black 2px solid;
     background-color: #16181d;
     color: white;
@@ -93,7 +100,7 @@ body {
 }
 
 
-.propos{
+.propos {
 
     display: flex;
     justify-content: center;
@@ -102,10 +109,62 @@ body {
 
 }
 
-.reser{
+.reser {
 
     display: flex;
     justify-content: center;
     align-items: center;
+
+}
+
+
+@media(max-width:767px) {
+
+
+    .nom1 {
+        font-family: Poppins;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .nav1 {
+        background-color: var(--fond);
+        padding: 10px;
+        height: 80px;
+        width: 100%;
+        border-bottom: #4a4e57 2px solid;
+
+
+    }
+
+
+    .navbar-brand {
+        font-family: Poppins;
+        font-weight: bold;
+        font-size: 20px;
+    }
+
+
+    .imgprofil {
+        border-radius: 40%;
+        width: 65px;
+        height: 65px;
+        object-fit: cover;
+
+
+    }
+
+
+    .profi1 {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 10px;
+        padding-bottom: 10px;
+        border-bottom: black 2px solid;
+
+    }
+
 
 }
