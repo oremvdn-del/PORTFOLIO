@@ -20,7 +20,7 @@ body {
 
 }
 
-main{
+main {
     flex: 1;
 }
 
@@ -68,6 +68,25 @@ main{
 
 }
 
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    border: #16181d 3px solid;
+    padding: 15px;
+    border-radius: 19px;
+    width: 580px;
+
+}
+
+.form1 {
+
+    border: #52555b 2px solid;
+
+}
 
 @media(max-width:767px) {
 
@@ -91,7 +110,18 @@ main{
     }
 
 
+    main {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
 
+    form {
+        border: #16181d 3px solid;
+        padding: 15px;
+        border-radius: 19px;
+        width: 580px;
+    }
 
 
 }
