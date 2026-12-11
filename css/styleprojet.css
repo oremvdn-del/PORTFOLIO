@@ -68,6 +68,35 @@ main{
 
 }
 
+.proj1{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: #16181d 2px solid;
+    border-top: #16181d 2px solid;
+
+}
+
+.projet1{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.projets1{
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+
+    margin: 10px;
+
+    gap: 16px;
+}
+.c1{
+    width: 400px;
+}
 
 @media(max-width:767px) {
 
@@ -90,6 +119,9 @@ main{
         font-size: 20px;
     }
 
+    .grille {
+    grid-template-columns: 1fr;
+  }
 
 
 
