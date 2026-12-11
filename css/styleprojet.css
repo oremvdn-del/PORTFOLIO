@@ -76,6 +76,7 @@ main {
     align-items: center;
     border-bottom: #16181d 2px solid;
     border-top: #16181d 2px solid;
+    border-radius: 10px;
 
 }
 
