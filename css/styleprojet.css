@@ -97,6 +97,12 @@ main {
     gap: 30px;
 }
 
+.t1{
+
+    text-align: justify;
+
+}
+
 
 @media(max-width:767px) {
 
