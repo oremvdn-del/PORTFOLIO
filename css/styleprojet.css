@@ -47,6 +47,7 @@ main{
     padding: 15px;
     margin: 15px;
 
+    box-sizing: border-box;
 }
 
 
@@ -96,6 +97,7 @@ main{
 }
 .c1{
     width: 400px;
+    box-sizing: border-box;
 }
 
 @media(max-width:767px) {
@@ -119,9 +121,31 @@ main{
         font-size: 20px;
     }
 
-    .grille {
+    .projets1 {
     grid-template-columns: 1fr;
   }
+
+  .projet1{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.c1{
+    width: 385px;
+    box-sizing: border-box;
+}
+
+.main {
+    border: #16181d 1px solid;
+    border-radius: 25px;
+    padding: 15px;
+    margin: 15px;
+    box-sizing: border-box;
+
+}
 
 
 
